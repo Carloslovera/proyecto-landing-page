@@ -7,7 +7,7 @@
 ---
 
 ## Link al Deploy
-🔗 **[VER PROYECTO EN VERCEL]()**
+🔗 **[VER PROYECTO EN VERCEL](https://proyecto-landing-page-theta.vercel.app/)**
 
 ---
 
@@ -30,11 +30,6 @@ Genera un sistema web completo con:
 3. Landing Page - Agente 2 (/agente-2/index.html)
 
 ---
-
-## Imagenes
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
 
 ## PORTADA DE ACCESO (index.html)
 **Requisitos:**
@@ -260,13 +255,13 @@ Devuelve solo código en bloques con la ruta del archivo. Genera el código comp
 ## Capturas de Pantalla
 
 ### Portada de Acceso
-![Portada](./screenshots/portada.png)
+![Portada](./img/image.png)
 
 ### Landing Page - Agente 1 (Claude 3.5 Sonnet)
-![Agente 1](./screenshots/agente-1.png)
+![Agente 1](./img/image-1.png)
 
 ### Landing Page - Agente 2 (ChatGPT GPT-4o)
-![Agente 2](./screenshots/agente-2.png)
+![Agente 2](./img/image-2.png)
 
 ---
 
