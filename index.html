@@ -1,0 +1,68 @@
+<!-- /index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Landing Page Challenge - Nutrición</title>
+  <link rel="stylesheet" href="css/portada.css"/>
+</head>
+<body>
+
+<header class="header">
+  <h1>Landing Page Challenge - Nutrición</h1>
+</header>
+
+<main class="container">
+
+  <section class="cards">
+
+    <div class="card">
+      <h2>Ver Prompt</h2>
+      <p>Revisar instrucciones del sistema</p>
+      <button onclick="openModal()">Abrir Prompt</button>
+    </div>
+
+    <div class="card">
+      <h2>Landing Agente 1</h2>
+      <p>Generado por Claude 3.5 Sonnet</p>
+      <a href="agente-1/index.html">Ver Landing</a>
+    </div>
+
+    <div class="card">
+      <h2>Landing Agente 2</h2>
+      <p>Generado por ChatGPT GPT-4o</p>
+      <a href="agente-2/index.html">Ver Landing</a>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <pre>
+Eres un Senior Full-Stack Developer con 10+ años de experiencia...
+(Nutrición Landing Page Challenge)
+    </pre>
+  </div>
+</div>
+
+<script>
+function openModal(){
+  document.getElementById("modal").style.display = "block";
+}
+function closeModal(){
+  document.getElementById("modal").style.display = "none";
+}
+
+window.onclick = function(e){
+  const modal = document.getElementById("modal");
+  if(e.target === modal) modal.style.display = "none";
+}
+</script>
+
+</body>
+</html>

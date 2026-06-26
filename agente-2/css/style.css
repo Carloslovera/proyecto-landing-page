@@ -1,0 +1,106 @@
+/* /agente-2/css/style.css */
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #e3f2fd;
+  color: #0d47a1;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #1565C0;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 3rem;
+  text-align: center;
+  background: #90CAF9;
+}
+
+.about {
+  padding: 2rem;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.services div {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.testimonials {
+  display: grid;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.testimonials div {
+  background: #bbdefb;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.contact {
+  padding: 2rem;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+input, textarea {
+  padding: 10px;
+}
+
+button {
+  background: #1565C0;
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #0d47a1;
+  color: white;
+}
+
+#menuBtn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  #menuBtn {
+    display: block;
+  }
+}

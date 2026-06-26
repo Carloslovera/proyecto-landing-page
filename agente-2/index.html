@@ -1,0 +1,72 @@
+<!-- /agente-2/index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NutriLife - Agente 2</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">NutriLife</div>
+
+  <nav id="nav">
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#testimonios">Testimonios</a>
+    <a href="#contacto">Contacto</a>
+    <a href="../index.html">← Volver</a>
+  </nav>
+
+  <button id="menuBtn">☰</button>
+</header>
+
+<section class="hero" id="inicio">
+  <h1>Transforma tu salud con nutrición inteligente</h1>
+  <button>Empieza hoy</button>
+</section>
+
+<section class="about">
+  <p>En NutriLife creamos planes personalizados de nutrición basados en ciencia y hábitos sostenibles para mejorar tu calidad de vida.</p>
+</section>
+
+<section id="servicios" class="services">
+  <div>🥗 Planes Personalizados</div>
+  <div>📊 Seguimiento Nutricional</div>
+  <div>🧘 Coaching de Hábitos</div>
+</section>
+
+<section id="testimonios" class="testimonials">
+  <div>“María G. - Bajé 10kg en 3 meses”</div>
+  <div>“Carlos R. - Energía increíble”</div>
+</section>
+
+<section id="contacto" class="contact">
+  <form id="form">
+    <input required placeholder="Nombre">
+    <input type="email" required placeholder="Email">
+    <textarea required placeholder="Mensaje"></textarea>
+    <button>Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 NutriLife</p>
+  <a href="../index.html">Volver a Portada</a>
+</footer>
+
+<script>
+document.getElementById("menuBtn").onclick = () => {
+  document.getElementById("nav").classList.toggle("active");
+};
+
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  alert("Mensaje enviado correctamente");
+});
+</script>
+
+</body>
+</html>
