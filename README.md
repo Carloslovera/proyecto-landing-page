@@ -31,6 +31,11 @@ Genera un sistema web completo con:
 
 ---
 
+## Imagenes
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+
 ## PORTADA DE ACCESO (index.html)
 **Requisitos:**
 - Header con título: "Landing Page Challenge - Nutrición"
